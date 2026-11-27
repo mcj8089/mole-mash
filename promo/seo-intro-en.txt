@@ -1,0 +1,37 @@
+Mole Mash - Free Online Whack-a-Mole Game
+==========================================
+
+META
+Title: Mole Mash - Free Online Whack-a-Mole Game
+Keywords: whack a mole, mole mash, free online game, browser game, html5 game, arcade, farm game, pipygames
+Description: Whack naughty moles in 60 seconds! Watch out for hedgehogs - hitting one costs you 10 points. A cozy farm-themed whack-a-mole arcade game, free to play in your browser.
+
+SHORT INTRO (≤160 chars)
+Moles pop out of the farm dirt - whack them for +10! But mind the hedgehogs: hitting one costs 10 points. 60 seconds, how high can you score?
+
+LONG DESCRIPTION
+Mole Mash is a cozy, hand-painted farm whack-a-mole arcade game that runs straight in your browser - no download, no install, totally free.
+
+ Naughty moles keep popping out of their burrows on the sunny farm. Grab your wooden mallet and bonk them back into the ground: every mole you whack is worth +10 points. But the farm is also home to tiny hedgehogs carrying daisies - they are our friends! Hitting a hedgehog costs you 10 points, so keep your eyes sharp.
+
+ You have exactly 60 seconds per round. Moles pop up faster and faster, several can appear at once, and every one of them stays on top only for a blink. Chain perfect hits to climb from rank D all the way to S and beat your best score. Whiffed swings are forgiven - only hedgehogs punish you - so stay aggressive!
+
+FEATURES
+- Classic one-tap whack-a-mole gameplay with authentic arcade feel
+- 60-second score attack rounds - perfect for a quick break
+- Risk & reward: 75% friendly moles (+10), 25% prickly hedgehogs (-10)
+- Rank system from D to S, with new-record celebrations
+- Reward-ad score doubling after every round
+- Fully hand-drawn storybook farm: barn, windmill, scarecrow, sunflowers and drifting clouds
+- Juicy feedback: dirt explosions, flying stars, swinging mallet, screen shake
+- Original music and sound effects
+- Works on desktop and mobile, portrait-friendly landscape canvas
+- Share your score to Facebook, X, Reddit, WhatsApp, Telegram, LinkedIn, YouTube, TikTok and Instagram
+
+HOW TO PLAY
+1. Tap / click a mole the moment it pops out - that's it!
+2. Avoid the hedgehogs with the daisy: -10 points.
+3. Score as much as you can before the 60-second timer runs out.
+
+PLAY NOW
+https://pipygames.com

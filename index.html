@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>Mole Mash - Free Online Whack-a-Mole Game</title>
+
+<!-- ==================== Open Graph / Twitter Card（社媒富媒体预览） ==================== -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pipygames.com" />
+<meta property="og:title" content="Mole Mash - Whack the Naughty Moles!" />
+<meta property="og:description" content="Naughty moles are raiding the garden! Whack them for +10, protect the hedgehog, beat the 60-second clock. Free to play!" />
+<meta property="og:image" content="assets/images/og-cover.jpg" />
+<meta property="og:url" content="https://pipygames.com" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mole Mash - Free Online Whack-a-Mole Game" />
+<meta name="twitter:description" content="Whack the naughty moles, mind the hedgehog, beat the clock! Free online garden whack-a-mole." />
+<meta name="twitter:image" content="assets/images/og-cover.jpg" />
+<meta name="description" content="Mole Mash: a free online garden whack-a-mole game. Whack moles for +10, avoid hedgehogs, 60-second time attack with juicy smash effects." />
+<meta name="keywords" content="whack a mole, mole game, whack-a-mole online, free online game, garden game, time attack" />
+
+<!-- importmap：ES Module 规范 -->
+<script type="importmap">
+{
+  "imports": {}
+}
+</script>
+
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='50' cy='62' rx='34' ry='30' fill='%238a5a2e'/><ellipse cx='50' cy='54' rx='10' ry='8' fill='%23e06a86'/><circle cx='36' cy='42' r='5' fill='%23241408'/><circle cx='64' cy='42' r='5' fill='%23241408'/><path d='M20 40 q30 -34 60 0 l-6 8 q-24 -26 -48 0z' fill='%23ffc02e'/></svg>" />
+</head>
+<body>
+<div id="app">
+  <canvas id="game-canvas" width="1024" height="768"></canvas>
+
+  <!-- UI 根层（菜单/弹框/HUD 附加件由 JS 动态构建） -->
+  <div id="ui-root"></div>
+
+  <!-- ==================== 开屏（站点网址 → 加载进度） ==================== -->
+  <div id="splash">
+    <div class="splash-bunting"></div>
+
+    <!-- 第 1 帧：站点品牌 -->
+    <div class="splash-phase" id="splash-site">
+      <div class="site-logo">pipygames<span>.com</span></div>
+      <p class="site-tip" data-i18n="splashSiteTip">Best free games, every week</p>
+    </div>
+
+    <!-- 第 2 帧：加载进度 -->
+    <div class="splash-phase" id="splash-loading">
+      <canvas id="splash-logo" width="460" height="240"></canvas>
+      <div class="load-bar-wrap">
+        <div class="load-bar"><div class="load-fill" id="load-fill"></div></div>
+        <p class="load-text"><span data-i18n="splashLoading">LOADING</span> <b id="load-pct">0%</b></p>
+      </div>
+      <button class="btn btn-primary splash-start" id="splash-start" data-i18n="splashTapToStart" style="visibility:hidden">TAP TO START</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

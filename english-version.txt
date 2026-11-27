@@ -1,0 +1,25 @@
+Mole Mash — Game Info (English)
+================================
+
+Title:
+Mole Mash — Whack-a-Mole Arcade
+
+Category:
+Casual (Arcade · Whack-a-Mole · Farm Game · 2D Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Casual, Arcade, Whack-a-Mole, Farm Game, Score Attack, Reflex Game, 2D Cartoon, Single-player, Short Round, Rank System, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls
+
+Short Description:
+Mole Mash is a cozy hand-painted farm whack-a-mole arcade game. Naughty moles pop out of their burrows on a sunny farm — bonk them back into the dirt for +10 each. But tiny hedgehogs carrying daisies are the farm's friends: hit one and you lose 10 points. You get exactly 60 seconds per round, moles pop faster and faster, and whiffed swings are forgiven. Chain hits to climb from rank D all the way to S. Free in your browser, one tap is all you need.
+
+How to Play:
+Naughty moles keep popping out of burrows all over a sunny farm. Grab the wooden mallet and bonk them back into the dirt — every mole you whack is worth +10 points. That's the whole loop: wait for a head, tap it, watch it pop back down.
+
+The farm is also home to tiny hedgehogs carrying daisies, and they are your friends. They peek out of the same holes in among the moles — roughly one in four creatures is a hedgehog, not a mole. Hit one and you lose 10 points. That's the tension: you want to swing aggressively because every mole is worth ten, but a split-second mistake on a hedgehog wipes out a nearby hit. Reading the head faster than you react is the whole skill.
+
+A round lasts exactly 60 seconds. Moles start at a gentle rate and speed up through the round; several heads can be up at once, and each one only stays on top for a blink before ducking back down. The late round turns into a chaos of holes, and the difference between a D and an S is how calmly you pick moles over hedgehogs when both are up at the same time.
+
+Whiffed swings are forgiven. If you tap empty dirt or swing at nothing, you lose nothing — only hedgehogs punish you. That keeps the pressure on target identification rather than on timing, and it's why the game feels good to play aggressively rather than scared. When the timer runs out, the result screen ranks you from D to S based on your score, with a little celebration if you've beaten your best.
+
+The art is fully hand-drawn storybook farm: a red barn, a windmill, a scarecrow, sunflowers and drifting clouds. Hits come with juicy feedback — dirt explosions, flying stars, the mallet swinging on screen, a little screen shake. Original music and sound effects tie it together. After every round you can double your coins through a rewarded ad, and share your score to any of the usual platforms. Sixty seconds, mallet in hand. Go.
